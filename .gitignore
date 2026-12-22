@@ -1,0 +1,39 @@
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local indexes and generated data
+.agentguard_index/
+*.faiss
+
+# Generated evaluation exports at repository root
+/agentguard_policy_evaluation.csv
+/agentguard_live_evaluation.csv
+/agentguard_live_evaluation_*.csv
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
